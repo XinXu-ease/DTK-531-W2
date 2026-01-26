@@ -1,5 +1,7 @@
 # DTK-531-W2
+
 **Project Description**
+
 This project demonstrates a minimal end-to-end pipeline that connects remote data streams to local and connect a LLM to analyse.
 Using MQTT, a publisher script simulates sensor data and sends it to a public broker. A subscriber script listens to the data, processes the received payload, and forwards it to an LLM for simple analysis. 
 
