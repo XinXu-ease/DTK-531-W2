@@ -68,6 +68,5 @@ The publisher sends simulated sensor data (temperature, humidity, timestamp) at 
 In the subscriber terminal, you should see output similar to:
 
 Topic: pythontest/sensors/xin/mysensor
-Message: {"temperature": 24.5, "humidity": 48.4, "timestamp": "..."}
-Response from LLM:
-<LLM-generated analysis of the sensor data>
+Message: {"temperature": ..., "humidity":..., "timestamp": "..."}
+Response from LLM:...
